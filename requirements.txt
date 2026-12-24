@@ -1,0 +1,1 @@
+crewai1.15.50 streamlit1.68.0 ddgs==9.16.1
